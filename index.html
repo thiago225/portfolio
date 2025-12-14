@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Portfólio Desenvolvedor Full Stack</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="assets/js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-[#111814] dark:text-white font-display overflow-x-hidden selection:bg-primary selection:text-background-dark">
+    <div class="relative flex min-h-screen w-full flex-col">
+        <!-- Navbar -->
+        <header
+            class="sticky top-0 z-50 flex items-center justify-between border-b border-solid border-[#29382f] bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 py-4 md:px-10 lg:px-40 transition-all duration-300">
+            <div class="flex items-center gap-4">
+                <div class="size-8 text-primary">
+                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor"></path>
+                    </svg>
+                </div>
+                <h2 class="text-lg font-bold leading-tight tracking-tight">Thiago Sá Dev</h2>
+            </div>
+            <nav class="hidden lg:flex flex-1 justify-end gap-8 items-center">
+                <div class="flex items-center gap-8">
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#sobre">Sobre Mim</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#skills">Skills</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="#integracoes">Integrações</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#projetos">Projetos</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="#experiencia">Experiência</a>
+                </div>
+                <a class="flex cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary hover:bg-primary/90 transition-colors text-background-dark text-sm font-bold shadow-[0_0_15px_rgba(48,232,122,0.3)]"
+                    href="#contato">
+                    <span class="truncate">Entrar em Contato</span>
+                </a>
+            </nav>
+            <button class="lg:hidden text-white">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </header>
+        <!-- Main Content -->
+        <main class="flex-1 flex flex-col items-center">
+            <!-- Hero Section -->
+            <section
+                class="w-full max-w-[1200px] px-6 py-12 md:py-24 lg:px-10 flex flex-col md:flex-row gap-10 items-center justify-between">
+                <div class="flex flex-col gap-6 md:w-1/2">
+                    <div class="flex items-center gap-2">
+                        <span
+                            class="inline-flex items-center rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
+                            Disponível para novos projetos
+                        </span>
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-black leading-[1.1] tracking-tight">
+                        Desenvolvedor <span class="text-primary">Full Stack</span> &amp; Especialista em <span
+                            class="text-primary">IA</span>
+                    </h1>
+                    <p class="text-base md:text-lg text-gray-400 font-body max-w-xl">
+                        Especialista em Back-end, Front-end, Integrações de Sistemas e Soluções de Inteligência
+                        Artificial. Transformando problemas complexos em código eficiente e escalável.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a class="flex items-center justify-center rounded-full h-12 px-8 bg-primary text-background-dark text-base font-bold shadow-[0_0_20px_rgba(48,232,122,0.4)] hover:shadow-[0_0_30px_rgba(48,232,122,0.6)] transition-all"
+                            href="#projetos">
+                            Ver Projetos
+                        </a>
+                        <a class="flex items-center justify-center rounded-full h-12 px-8 bg-surface-dark border border-[#29382f] text-white text-base font-bold hover:bg-[#29382f] transition-all"
+                            href="#contato">
+                            Entrar em Contato
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center md:justify-end relative">
+                    <div
+                        class="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-primary/20 blur-[100px] rounded-full">
+                    </div>
+                    <div
+                        class="w-full max-w-[400px] aspect-square rounded-[2.5rem] overflow-hidden border border-[#29382f] bg-surface-dark relative group">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-60">
+                        </div>
+                        <img alt="Professional developer working on code in a dark environment"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                            data-alt="Portrait of a male developer with glasses looking at a screen"
+                            src="/assets/image/eu.png" />
+                        <div
+                            class="absolute bottom-6 left-6 right-6 p-4 bg-background-dark/80 backdrop-blur-md rounded-xl border border-white/10">
+                            <div class="flex items-center gap-3">
+                                <div class="bg-primary/20 p-2 rounded-lg text-primary">
+                                    <span class="material-symbols-outlined">terminal</span>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-400">Stack Atual</p>
+                                    <p class="font-bold text-sm">Node.js + Python + PHP + Kotlin + API REST</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Sobre Mim -->
+            <section class="w-full max-w-[960px] px-6 py-16 lg:px-0" id="sobre">
+                <div class="flex flex-col gap-6">
+                    <h2 class="text-2xl md:text-3xl font-bold border-l-4 border-primary pl-4">Sobre Mim</h2>
+                    <div class="bg-surface-dark p-8 rounded-2xl border border-[#29382f]">
+                        <p class="text-gray-300 text-lg leading-relaxed font-body">
+                            Com vasta experiência em <strong class="text-white">Node.js, PHP e Python</strong>, atuo na
+                            coordenação de equipes técnicas e no desenvolvimento de soluções robustas. Meu foco inclui
+                            integrações complexas com plataformas de logística e implementação de <strong
+                                class="text-primary">Inteligência Artificial</strong> para otimização de processos. Sou
+                            apaixonado por resolver gargalos de performance e criar arquiteturas escaláveis.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <!-- Tecnologias & Habilidades (Bento Grid Style) -->
+            <section class="w-full max-w-[1200px] px-6 py-16 lg:px-10" id="skills">
+                <h2 class="text-2xl md:text-3xl font-bold mb-10 text-center">Tecnologias &amp; Habilidades</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Backend Card -->
+                    <div
+                        class="bg-surface-dark border border-[#29382f] p-6 rounded-2xl hover:border-primary/50 transition-colors group">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span
+                                class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">dns</span>
+                            <h3 class="text-xl font-bold">Back-end</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span
+                                class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">Node.js</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">Python</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">PHP</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">Kotlin</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">API
+                                REST/GraphQL</span>
+                        </div>
+                    </div>
+                    <!-- AI Card (Featured) -->
+                    <div
+                        class="bg-gradient-to-br from-surface-dark to-[#1a3d2b] border border-primary/30 p-6 rounded-2xl md:col-span-2 relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 p-10 bg-primary/10 blur-[60px] rounded-full"></div>
+                        <div class="flex items-center gap-3 mb-4 relative z-10">
+                            <span
+                                class="material-symbols-outlined text-primary text-3xl group-hover:rotate-12 transition-transform">psychology</span>
+                            <h3 class="text-xl font-bold">Inteligência Artificial</h3>
+                        </div>
+                        <p class="text-gray-400 mb-4 text-sm font-body">Implementação de modelos preditivos e
+                            processamento de linguagem natural.</p>
+                        <div class="flex flex-wrap gap-2 relative z-10">
+                            <span
+                                class="px-3 py-1 bg-primary/20 text-primary rounded-full text-sm border border-primary/30 font-medium">TensorFlow</span>
+                            <span
+                                class="px-3 py-1 bg-primary/20 text-primary rounded-full text-sm border border-primary/30 font-medium">PyTorch</span>
+                            <span
+                                class="px-3 py-1 bg-primary/20 text-primary rounded-full text-sm border border-primary/30 font-medium">OpenAI
+                                API</span>
+                            <span
+                                class="px-3 py-1 bg-primary/20 text-primary rounded-full text-sm border border-primary/30 font-medium">LangChain</span>
+                            <span
+                                class="px-3 py-1 bg-primary/20 text-primary rounded-full text-sm border border-primary/30 font-medium">Computer
+                                Vision</span>
+                        </div>
+                    </div>
+                    <!-- Frontend Card -->
+                    <div
+                        class="bg-surface-dark border border-[#29382f] p-6 rounded-2xl hover:border-primary/50 transition-colors group">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span
+                                class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">html</span>
+                            <h3 class="text-xl font-bold">Front-end</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">React</span>
+                            <span
+                                class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">Next.js</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">Tailwind
+                                CSS</span>
+                        </div>
+                    </div>
+                    <!-- Infra Card -->
+                    <div
+                        class="bg-surface-dark border border-[#29382f] p-6 rounded-2xl hover:border-primary/50 transition-colors group">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span
+                                class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">cloud</span>
+                            <h3 class="text-xl font-bold">Infra &amp; Monitoramento</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">AWS</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">Docker</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">CI/CD</span>
+                        </div>
+                    </div>
+                    <!-- Management Card -->
+                    <div
+                        class="bg-surface-dark border border-[#29382f] p-6 rounded-2xl hover:border-primary/50 transition-colors group">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span
+                                class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">groups</span>
+                            <h3 class="text-xl font-bold">Gestão &amp; Liderança</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">Scrum</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">Mentoria
+                                Técnica</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">Code
+                                Review</span>
+                            <span class="px-3 py-1 bg-white/5 rounded-full text-sm border border-white/10">Arquitetura
+                                de Software</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Integrações (Marquee Style Layout) -->
+            <section class="w-full py-16 bg-[#0f1d16] border-y border-[#29382f]" id="integracoes">
+                <div class="max-w-[1200px] mx-auto px-6 lg:px-10">
+                    <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+                        <div class="md:w-1/3">
+                            <h2 class="text-2xl font-bold mb-3">Integrações Realizadas</h2>
+                            <p class="text-gray-400 text-sm leading-relaxed">
+                                Histórico comprovado de integrações complexas com grandes players de logística e
+                                delivery, garantindo confiabilidade e performance em tempo real.
+                            </p>
+                        </div>
+                        <div class="md:w-2/3 grid grid-cols-1 sm:grid-cols-3 gap-4 w-full">
+                            <!-- Integration Item 1 -->
+                            <div
+                                class="bg-background-dark p-6 rounded-xl flex flex-col items-center justify-center gap-3 border border-white/5 hover:border-primary/30 transition-all group">
+                                <div class="h-12 w-12 bg-white rounded-full flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-black text-2xl">local_taxi</span>
+                                </div>
+                                <h3 class="font-bold text-white">Uber</h3>
+                                <p class="text-xs text-center text-gray-500">Direct API</p>
+                            </div>
+                            <!-- Integration Item 2 -->
+                            <div
+                                class="bg-background-dark p-6 rounded-xl flex flex-col items-center justify-center gap-3 border border-white/5 hover:border-primary/30 transition-all group">
+                                <div class="h-12 w-12 bg-[#EA1D2C] rounded-full flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-white text-2xl">restaurant</span>
+                                </div>
+                                <h3 class="font-bold text-white">iFood Shipping</h3>
+                                <p class="text-xs text-center text-gray-500">Logistics API</p>
+                            </div>
+                            <!-- Integration Item 3 -->
+                            <div
+                                class="bg-background-dark p-6 rounded-xl flex flex-col items-center justify-center gap-3 border border-white/5 hover:border-primary/30 transition-all group">
+                                <div class="h-12 w-12 bg-[#FFBB00] rounded-full flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-black text-2xl">two_wheeler</span>
+                                </div>
+                                <h3 class="font-bold text-white">99 Entregas</h3>
+                                <p class="text-xs text-center text-gray-500">Corporate API</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Projetos em Destaque -->
+            <section class="w-full max-w-[1200px] px-6 py-20 lg:px-10" id="projetos">
+                <div class="flex justify-between items-end mb-10">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-2">Projetos em Destaque</h2>
+                        <p class="text-gray-400">Soluções que geram impacto real.</p>
+                    </div>
+                    <a class="hidden md:flex items-center gap-2 text-primary text-sm font-bold hover:gap-3 transition-all"
+                        target="_blank" href="https://github.com/thiago225?tab=repositories">
+                        Ver todos no GitHub <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <article
+                        class="bg-surface-dark rounded-2xl overflow-hidden border border-[#29382f] flex flex-col h-full hover:shadow-[0_0_25px_rgba(0,0,0,0.5)] transition-shadow">
+                        <div class="h-48 bg-cover bg-center relative"
+                            data-alt="Abstract data visualization dashboard screen with charts and graphs"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCfcU1EK7w9NFPxbU_bDD_twMwsYjAeQBODhRnVmcgKrPhoK-DNZezr5rJgs_DewnM6lnmO6GtA53b1ZpzRFf5CISdysuR22q_gJtrOwoZ9sUWuDJlRoq3E0CILMctb9Vv9i0hTEqix5X6y56oD44yJqgxG6H_7hejptY8HgAMEQBU1PoZTMQkm-fLb-1kBrBtZLZk18H1Jry-yMNRkIUQ3qAHwoE97sGThJ2E7bfSOphgJsnIkjt47KouqKIZnloAnXtOlPl6dDcds');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-surface-dark to-transparent"></div>
+                            <div
+                                class="absolute top-4 right-4 bg-black/60 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-mono text-primary border border-primary/20">
+                                v2.0 Live</div>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <h3 class="text-xl font-bold mb-2">Projeto Atlas — Chatbot Assistente Inteligente para
+                                WhatsApp</h3>
+                            <p class="text-gray-400 text-sm mb-4 font-body flex-1">
+                                O Atlas foi criado para reduzir custos operacionais, aumentar a eficiência do
+                                atendimento e oferecer uma experiência conversacional avançada, utilizando inteligência
+                                artificial de forma prática e integrada aos processos de negócio.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="text-xs font-medium text-white bg-white/10 px-2 py-1 rounded">Python</span>
+                                <span
+                                    class="text-xs font-medium text-white bg-white/10 px-2 py-1 rounded">Node.js</span>
+                                <span class="text-xs font-medium text-white bg-white/10 px-2 py-1 rounded">PHP</span>
+                            </div>
+                            <!-- <a class="inline-flex items-center text-primary text-sm font-bold hover:underline"
+                                href="#">Ver Case Study</a> -->
+                        </div>
+                    </article>
+                    <!-- Project 2 -->
+                    <article
+                        class="bg-surface-dark rounded-2xl overflow-hidden border border-[#29382f] flex flex-col h-full hover:shadow-[0_0_25px_rgba(0,0,0,0.5)] transition-shadow">
+                        <div class="h-48 bg-cover bg-center relative"
+                            data-alt="Warehouse shelves with automated inventory system interface overlay"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAivHRckFIQdhLJqTR0JIL69beoHUeLCdrOYgAEWucSZFwOzm6T_AFUpzI4ioEUJrReQtcbkcobCfBJNDI1NkXjjgu6-Ysink9jgpTgn-aGGOo6vzW1huc2l_Jk6SkcRLZFmZyZInPUGJ8JtrHRpj75vu_tqTOs8idJq8IEmfjJdZOYkTZ_qSRQt5EkszxYQG8YyNSED_Jrpk0FjH50zF_4-lYBKA2rV4E5mjc2rzTk68pfSwoINS0Q1rKwdcxcdjsuDGzbSos96yrk');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-surface-dark to-transparent"></div>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <h3 class="text-xl font-bold mb-2">Projeto WMS - em andamento</h3>
+                            <p class="text-gray-400 text-sm mb-4 font-body flex-1">
+                                Warehouse Management System completo. Controle de estoque, picking, packing e expedição
+                                com integração direta aos principais ERPs do mercado.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="text-xs font-medium text-white bg-white/10 px-2 py-1 rounded">PHP</span>
+                                <span class="text-xs font-medium text-white bg-white/10 px-2 py-1 rounded">MySQL</span>
+                                <span class="text-xs font-medium text-white bg-white/10 px-2 py-1 rounded">React</span>
+                            </div>
+                            <!-- <a class="inline-flex items-center text-primary text-sm font-bold hover:underline"
+                                href="#">Ver Case Study</a> -->
+                        </div>
+                    </article>
+                    <!-- Project 3 -->
+                    <article
+                        class="bg-surface-dark rounded-2xl overflow-hidden border border-[#29382f] flex flex-col h-full hover:shadow-[0_0_25px_rgba(0,0,0,0.5)] transition-shadow">
+                        <div class="h-48 bg-cover bg-center relative"
+                            data-alt="Industrial machine control panel interface close up"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAVYuRBFLARSpCI7GYO-6D9dK_Vc2pxWxg5Z9OthghI0Wdza8esYuOfCqx4sj4GjK0KCsBJQHqTSlfYT1j8iqPeVmM0Mk3xMGuXpjvS0CuluWoW3iUSSQCdHSXMLmUL8kP3sLuqSY88nm7gr-6ju9p-c5tP92_eWA745XEqQTyzhUscVvloNg_HbpPFMJkpf2TingJVj8f1_u3xCb1SVmmtQm1U-rXjS62nF49_zrMN2A3Or-Grqfn4DCajC7h4VQWU8WNw4I_rmetm');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-surface-dark to-transparent"></div>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <h3 class="text-xl font-bold mb-2">Projeto IHM — Plataforma de Monitoramento e Gestão de
+                                Infraestrutura</h3>
+                            <p class="text-gray-400 text-sm mb-4 font-body flex-1">
+                                O Projeto IHM nasceu com o objetivo de aumentar a eficiência operacional, reduzir o
+                                tempo médio de resolução de incidentes (MTTR) e oferecer visibilidade completa da
+                                infraestrutura e integrações, tornando o suporte mais ágil, técnico e estratégico.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="text-xs font-medium text-white bg-white/10 px-2 py-1 rounded">PHP</span>
+                                <span
+                                    class="text-xs font-medium text-white bg-white/10 px-2 py-1 rounded">HTML/CSS/JavaScript</span>
+                                <span class="text-xs font-medium text-white bg-white/10 px-2 py-1 rounded">MySQL</span>
+                            </div>
+                            <!-- <a class="inline-flex items-center text-primary text-sm font-bold hover:underline"
+                                href="#">Ver Case Study</a> -->
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <!-- Desafios & Evolução + Experiência -->
+            <section class="w-full bg-[#161f1a] py-20 px-6 lg:px-10">
+                <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+                    <!-- LeetCode / Desafios -->
+                    <div class="flex flex-col gap-6">
+                        <h2 class="text-2xl font-bold">Desafios &amp; Evolução Contínua</h2>
+                        <div class="bg-surface-dark rounded-2xl p-6 border border-[#29382f] relative overflow-hidden">
+                            <!-- Background accent -->
+                            <div class="absolute -right-10 -top-10 w-40 h-40 bg-primary/5 rounded-full blur-3xl"></div>
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="bg-[#ffa116] p-2 rounded-lg text-black">
+                                    <span class="material-symbols-outlined">code</span>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-bold">LeetCode Stats</h3>
+                                    <p class="text-xs text-gray-400">Problem Solving</p>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center mb-6">
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-primary">3773</div>
+                                    <div class="text-xs text-gray-500 uppercase tracking-wider">Solved</div>
+                                </div>
+                                <div class="h-10 w-[1px] bg-white/10"></div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-white">2.622.207</div>
+                                    <div class="text-xs text-gray-500 uppercase tracking-wider">Global Rank</div>
+                                </div>
+                                <div class="h-10 w-[1px] bg-white/10"></div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-[#ffa116]">39</div>
+                                    <div class="text-xs text-gray-500 uppercase tracking-wider">Contest Rating</div>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-3 gap-4 text-center">
+                                <div>
+                                    <div class="text-lg font-semibold text-green-400">36/916</div>
+                                    <div class="text-xs text-gray-500">Easy</div>
+                                </div>
+                                <div>
+                                    <div class="text-lg font-semibold text-yellow-400">1/1966</div>
+                                    <div class="text-xs text-gray-500">Medium</div>
+                                </div>
+                                <div>
+                                    <div class="text-lg font-semibold text-red-400">2/891</div>
+                                    <div class="text-xs text-gray-500">Hard</div>
+                                </div>
+                            </div>
+                            <div class="w-full bg-white/5 rounded-full h-2 mt-4 mb-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 1%"></div>
+                            </div>
+                            <p class="text-xs text-gray-400 text-right">Locked Badge - Dec LeetCoding Challenge</p>
+                        </div>
+                    </div>
+                    <!-- Experiência Profissional -->
+                    <div class="flex flex-col gap-6" id="experiencia">
+                        <h2 class="text-2xl font-bold">Experiência Profissional</h2>
+                        <div class="relative pl-8 border-l border-white/10 space-y-10">
+                            <!-- Job 1 -->
+                            <div class="relative">
+                                <div
+                                    class="absolute -left-[37px] top-1 h-5 w-5 rounded-full bg-primary border-4 border-background-dark">
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <div class="flex flex-wrap items-baseline gap-2">
+                                        <h3 class="text-xl font-bold text-white">Tech Lead - Pleno &amp; Full Stack
+                                            Developer
+                                        </h3>
+                                        <span class="text-primary text-sm font-medium">@ Ativmob</span>
+                                    </div>
+                                    <span class="text-xs text-gray-500 font-mono">2024 - Presente</span>
+                                    <p class="text-gray-400 text-sm leading-relaxed mt-2 font-body">
+                                        Liderança técnica do time de desenvolvimento. Responsável pela arquitetura de
+                                        microsserviços e integração com gateways logísticos (Uber, iFood). Implementação
+                                        de pipeline CI/CD reduzindo o tempo de deploy em 60%.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Job 2 -->
+                            <div class="relative">
+                                <div
+                                    class="absolute -left-[37px] top-1 h-5 w-5 rounded-full bg-gray-600 border-4 border-background-dark">
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <div class="flex flex-wrap items-baseline gap-2">
+                                        <h3 class="text-xl font-bold text-gray-300">Junior Backend Developer</h3>
+                                        <span class="text-gray-500 text-sm font-medium">@ Ativmob</span>
+                                    </div>
+                                    <span class="text-xs text-gray-500 font-mono">2022 - 2024</span>
+                                    <p class="text-gray-400 text-sm leading-relaxed mt-2 font-body">
+                                        Desenvolvimento de APIs RESTful em PHP e otimização de queries SQL. Criação
+                                        de módulos de Inteligência Artificial para roteirização.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Contato -->
+            <section class="w-full max-w-[800px] px-6 py-24 text-center" id="contato">
+                <h2 class="text-3xl md:text-4xl font-black mb-6">Vamos construir algo incrível?</h2>
+                <p class="text-gray-400 text-lg mb-10 max-w-2xl mx-auto">
+                    Estou sempre aberto a discutir novos projetos, ideias criativas ou oportunidades de fazer parte de
+                    suas visões.
+                </p>
+
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-12">
+                    <!-- Botão de e-mail -->
+                    <a class="flex items-center gap-3 px-8 py-4 bg-surface-dark border border-[#29382f] rounded-full hover:border-primary text-white transition-all group"
+                        href="mailto:thiago.art1007@gmail.com">
+                        <span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">
+                            mail
+                        </span>
+                        <span class="font-bold">thiago.art1007@gmail.com</span>
+                    </a>
+
+                    <!-- Redes sociais -->
+                    <div class="flex gap-4">
+                        <a aria-label="LinkedIn"
+                            class="h-14 w-14 flex items-center justify-center rounded-full bg-surface-dark border border-[#29382f] hover:bg-[#0077b5] hover:text-white hover:border-[#0077b5] transition-all text-gray-400"
+                            href="https://www.linkedin.com/in/thiago-s%C3%A1-3b1576257/" target="_blank"
+                            rel="noopener noreferrer">
+                            <span class="font-bold text-xl">in</span>
+                        </a>
+
+                        <a aria-label="GitHub"
+                            class="h-14 w-14 flex items-center justify-center rounded-full bg-surface-dark border border-[#29382f] hover:bg-[#333] hover:text-white hover:border-[#333] transition-all text-gray-400"
+                            href="https://github.com/thiago225" target="_blank" rel="noopener noreferrer">
+                            <span class="font-bold text-xl">Git</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Botão principal "Iniciar Conversa" que abre o e-mail -->
+                <a href="mailto:thiago.art1007@gmail.com?subject=Olá%20Thiago%2C%20gostaria%20de%20conversar%20sobre..."
+                    class="inline-block w-full md:w-auto px-10 py-4 bg-primary text-background-dark font-bold rounded-full text-lg shadow-[0_0_20px_rgba(48,232,122,0.4)] hover:shadow-[0_0_40px_rgba(48,232,122,0.6)] hover:-translate-y-1 transition-all">
+                    Iniciar Conversa
+                </a>
+            </section>
+        </main>
+        <footer class="border-t border-[#29382f] py-8 text-center text-gray-500 text-sm">
+            <p>© 2025 Dev Portfolio. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
